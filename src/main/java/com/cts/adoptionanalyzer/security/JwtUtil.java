@@ -65,9 +65,9 @@ public class JwtUtil {
     }
 
     private String doGenerateToken(Map<String, Object> claims, String subject) {
-
+        Date expiration = new Date(System.currentTimeMillis() + 1000 * 60 * 15);
         return Jwts.builder().setClaims(claims).setSubject(subject).setIssuedAt(new Date(System.currentTimeMillis()))
-                .setExpiration(new Date(System.currentTimeMillis() + jwtTokenValidity * 1000))
+                .setExpiration(expiration)
                 .signWith(SignatureAlgorithm.HS256, secret).compact();
     }
 

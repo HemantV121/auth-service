@@ -35,13 +35,6 @@ public class AuthConfig {
 //                .httpBasic(Customizer.withDefaults())
                 .build();
 
-                //requestMatchers("/api/v1/bookmark/**").hasRole("USER")
-                //                .requestMatchers("/api/v1/job/**").hasRole("USER")
-                //                .requestMatchers("/api/v1/user/**").hasAnyRole( "USER")
-                //                .requestMatchers("/api/v1/job/all/**",
-                //                        "/api/v1/job/industry/**",
-                //                        "/api/v1/job/location/**",
-                //                       "/api/v1/job/growthProjection/**").permitAll(
     }
 
     @Bean
